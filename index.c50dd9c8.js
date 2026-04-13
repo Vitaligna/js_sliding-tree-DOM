@@ -1,0 +1,2 @@
+document.querySelector(".tree").querySelectorAll("li").forEach(function(e){var n=document.createElement("span"),t=[];e.childNodes.forEach(function(e){e.nodeType===Node.TEXT_NODE&&e.textContent.trim()&&t.push(e)}),t.forEach(function(e){n.appendChild(e)}),e.insertBefore(n,e.firstChild),n.addEventListener("click",function(e){var n=e.currentTarget.nextElementSibling;n&&("none"===n.style.display?n.style.display="block":n.style.display="none")})});
+//# sourceMappingURL=index.c50dd9c8.js.map
